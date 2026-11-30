@@ -11,7 +11,9 @@ void solve() {
 
   ll num_sum = 0;
   ll x;
+
   vector<int> a(n - 1);
+
   for (int i = 0; i < n - 1; i++) {
     cin >> x;
     num_sum += x;
